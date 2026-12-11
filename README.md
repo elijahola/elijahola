@@ -2,13 +2,14 @@
 
 **AI Product Manager — Chicago, IL.** I ship specs and I ship code.
 
-Product Manager & Member of Technical Staff at **Pulse Security AI**, where I lead the
-Program Management product team and own the forward-deployed surface for our flagship
-enterprise design partner. Previously **Product Manager II, Consumer Identity at Microsoft**.
+Currently building **[Vhyral](https://vhyral.com)** full-time. Previously Product Manager &
+Member of Technical Staff at **Pulse Security AI**, where I led the Program Management product
+team and owned the forward-deployed surface for our flagship enterprise design partner, and
+before that **Product Manager II, Consumer Identity at Microsoft**.
 
 ### What I actually do
 
-- **Forward-deployed product work.** I sit with customer engineers and control owners, not
+- **Forward-deployed product work.** I sat with customer engineers and control owners, not
   on quarterly check-ins. I confirmed a 24-control register against a live tenant line by
   line and found where it had silently diverged. One spec went from that conversation to
   production in six days.
@@ -17,10 +18,10 @@ enterprise design partner. Previously **Product Manager II, Consumer Identity at
   on an identical prompt — one pass cannot separate a real change from model variance.
   Budget extraction went 2/8 → 6/8 golden cases, documents read 12/41 → 48/48. I logged in
   the same tracker that the release exam still had not passed.
-- **I write production code alongside the PM role.** 25 pull requests merged into our
+- **I write production code alongside the PM role.** 25 pull requests merged into a
   production monorepo in five months, built as reference implementations in Claude Code and
-  reviewed by engineers. Now standing team practice. My PRDs carry fixture-exact acceptance
-  criteria instead of estimates.
+  reviewed by engineers, and it became standing team practice. My PRDs carry fixture-exact
+  acceptance criteria instead of estimates.
 - **Platform and API work at scale.** At Microsoft I owned API contracts consumed by 7+
   product surfaces and built the sign-in/sign-up migration engine across Outlook, Teams,
   Xbox, Windows and M365, sequencing rollout by risk tier across 300M+ accounts.
@@ -30,7 +31,7 @@ enterprise design partner. Previously **Product Manager II, Consumer Identity at
 
 ### Building
 
-**[Vhyral](https://vhyral.com)** — solo-built, web + iOS + Android. AI onboarding that
+**[Vhyral](https://vhyral.com)** — my current focus. Solo-built, web + iOS + Android. AI onboarding that
 builds a small business a working site, bookings with Stripe deposits, lead alerts.
 ~356,000 lines of TypeScript and Python; NestJS on Postgres, Playwright and Puppeteer
 workers, Stripe, OpenAI's SDK running the production AI features. 1,410 commits on main.
