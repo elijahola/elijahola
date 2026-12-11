@@ -5,7 +5,8 @@
 Currently building **[Vhyral](https://vhyral.com)** full-time. Previously Product Manager &
 Member of Technical Staff at **Pulse Security AI**, where I led the Program Management product
 team and owned the forward-deployed surface for our flagship enterprise design partner, and
-before that **Product Manager II, Consumer Identity at Microsoft**.
+before that **five years at Microsoft**, from intern on Enterprise Identity through Product
+Manager I to **Product Manager II, Consumer Identity**.
 
 ### What I actually do
 
@@ -35,6 +36,22 @@ before that **Product Manager II, Consumer Identity at Microsoft**.
 builds a small business a working site, bookings with Stripe deposits, lead alerts.
 ~356,000 lines of TypeScript and Python; NestJS on Postgres, Playwright and Puppeteer
 workers, Stripe, OpenAI's SDK running the production AI features. 1,410 commits on main.
+
+**[OraVew / VenueBox](https://github.com/OraVew)** — the company I co-founded before Vhyral,
+and where the product thesis came from. We ran a 1,900 sq ft Chicago event venue and
+production studio: 400+ guests a month, 5 stars across 100+ reviews on Google, Peerspace,
+TagVenue, Storefront and Zola. I sold through those marketplaces and paid their commissions,
+so I built the direct-booking alternative — first a channel manager for our own venue
+(inquiries from Peerspace, email and the website in one place, plus event scheduling and
+cleaning and security staffing), then productized as VenueBox for other owners: 51 venues
+onboarded across Chicago, Houston, Dallas and Philadelphia. I ran the paid acquisition too —
+38 Meta campaigns, 800+ qualified leads, one funnel at 404 leads for $9.06 each.
+
+**Most of my code is in that org, not on this profile.** `github.com/OraVew` holds 13
+repositories built between 2023 and 2026 — roughly 2,400 of its ~3,000 commits are mine,
+written while running the venue. The big ones are `cmbeta` (the channel manager and
+matchmaking platform, 2,213 commits), `channelmanager`, `veyraOS`, `honeybooker` and
+`venuebox`.
 
 **[therapyequipped](https://github.com/elijahola/therapyequipped)** — most recent commits
 are agent co-authored. A public example of how I work with coding agents.
