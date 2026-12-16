@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/main/assets/banner-dark.svg">
-    <img alt="Elijah Olasunkanmi, AI Product Manager in Chicago. I ship specs and I ship code." src="https://raw.githubusercontent.com/elijahola/elijahola/main/assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/banner-dark.svg">
+    <img alt="Elijah Olasunkanmi, AI Product Manager in Chicago. I ship specs and I ship code." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
@@ -21,8 +21,8 @@
 ## Receipts
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/main/assets/receipts-dark.svg">
-  <img alt="300M+ accounts in the sign-in migration at Microsoft. 7+ surfaces on API contracts I owned at Microsoft. $8M of fraud found in an $80M spend at Microsoft. 25 PRs merged in five months at Pulse Security AI. 356K lines of TypeScript and Python at Vhyral. 51 venues onboarded in four cities at VenueBox." src="https://raw.githubusercontent.com/elijahola/elijahola/main/assets/receipts-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/receipts-dark.svg">
+  <img alt="300M+ accounts in the sign-in migration at Microsoft. 7+ surfaces on API contracts I owned at Microsoft. $8M of fraud found in an $80M spend at Microsoft. 25 PRs merged in five months at Pulse Security AI. 356K lines of TypeScript and Python at Vhyral. 51 venues onboarded in four cities at VenueBox." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/receipts-light.svg" width="100%">
 </picture>
 
 ---
