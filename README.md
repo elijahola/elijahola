@@ -1,33 +1,100 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/banner-dark.svg">
-    <img alt="Elijah Olasunkanmi, AI Product Manager in Chicago. I ship specs and I ship code." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/banner-light.svg" width="100%">
-  </picture>
+  <img alt="Elijah Olasunkanmi, Greater Chicago Area. I've shipped to 300M users and I still answer the door. Ex-Microsoft PM II, AI product, forward-deployed, LLM evals." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/hero.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://vhyral.com"><img alt="Building Vhyral" src="https://img.shields.io/badge/building-Vhyral-0081f2?style=for-the-badge&labelColor=071a33"></a>
-  <img alt="Previously Pulse Security AI" src="https://img.shields.io/badge/previously-Pulse_Security_AI-1b3f6e?style=for-the-badge&labelColor=071a33">
-  <img alt="Previously Microsoft Identity" src="https://img.shields.io/badge/previously-Microsoft_Identity-1b3f6e?style=for-the-badge&labelColor=071a33">
-  <a href="https://www.linkedin.com/in/elijaholasunkanmi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071a33"></a>
+  <a href="https://www.vhyral.com/elijah"><img alt="Full profile" src="https://img.shields.io/badge/full_profile-vhyral.com/elijah-3f3f46?style=for-the-badge&labelColor=18181b"></a>
+  <a href="https://vhyral.com"><img alt="Vhyral" src="https://img.shields.io/badge/building-Vhyral-3f3f46?style=for-the-badge&labelColor=18181b"></a>
+  <a href="https://www.linkedin.com/in/elijaholasunkanmi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3f3f46?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=18181b"></a>
 </p>
 
-> **AI Product Manager, Chicago.** Five years at Microsoft from intern to Product Manager II on
-> Identity, then the forward-deployed surface at Pulse Security AI. Now building
-> [Vhyral](https://vhyral.com) full-time. I write the spec, and then I write the pull request.
+Product manager who writes the spec and then writes the pull request. Five years at Microsoft on
+Identity, from intern to PM II, then the forward-deployed surface at Pulse Security AI. Now
+building [Vhyral](https://vhyral.com) full-time.
 
 ---
 
-## Receipts
+## What I Build
+
+<table>
+<tr><td valign="top" width="50%">
+
+**Account Access Logic Engine** &nbsp;<kbd>Microsoft</kbd>
+
+The system that decides what a user sees between hitting a Microsoft product and actually using
+it. Sign-in, recovery, fraud detection, compliance enforcement, across Outlook, Teams, Xbox,
+Copilot, Windows and Office 365 at once. 300 million accounts.
+
+Consolidated 100-plus possible interrupt screens down to 23. Ran Kusto SQL across billions of
+auth events to build the cost model before anyone asked for it.
+
+</td><td valign="top" width="50%">
+
+**CAE Strict Location Enforcement** &nbsp;<kbd>Microsoft</kbd>
+
+Enterprise access control for Azure Active Directory. Took Continuous Access Evaluation from
+5 tenants to 10,000-plus across financial services, telecom and car manufacturing.
+
+The product problem was a permission model that enforces compliance in real time without
+locking out legitimate users mid-session. The docs are
+[in my fork](https://github.com/elijahola/azure-docs), and upstream.
+
+</td></tr>
+<tr><td valign="top">
+
+**The eval harness** &nbsp;<kbd>Pulse Security AI</kbd>
+
+8 graded cases across two lanes against hand-built answer keys, because a wrong number is worse
+than no number when the number moves money.
+
+Every code version runs twice on an identical prompt. One pass cannot separate a real change
+from model variance. 25 pull requests merged into the production monorepo in five months,
+written as reference implementations and reviewed by engineers.
+
+</td><td valign="top">
+
+**[Vhyral](https://vhyral.com)** &nbsp;<kbd>Co-Founder</kbd>
+
+Built from the internal tooling I made to operate OraVew. Once I had a working system, other
+operators wanted it.
+
+TypeScript SaaS: mobile-first site builder, Stripe payments, contracts, calendar sync, an AI
+intake agent on the Anthropic API with Twilio TwiML for outbound qualification. Web, iOS and
+Android. ~356,000 lines, 1,410 commits on main.
+
+</td></tr>
+</table>
+
+> [!NOTE]
+> **Most of my code is not on this profile.** [`github.com/OraVew`](https://github.com/OraVew)
+> holds 13 repositories built between 2023 and 2026, and roughly 2,400 of its ~3,000 commits are
+> mine, written while running the venue. The big ones are `cmbeta` (channel manager and
+> matchmaking, 2,213 commits), `channelmanager`, `veyraOS`, `honeybooker` and `venuebox`.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/receipts-dark.svg">
-  <img alt="300M+ accounts in the sign-in migration at Microsoft. 7+ surfaces on API contracts I owned at Microsoft. $8M of fraud found in an $80M spend at Microsoft. 25 PRs merged in five months at Pulse Security AI. 356K lines of TypeScript and Python at Vhyral. 51 venues onboarded in four cities at VenueBox." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/receipts-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/proof-dark.svg">
+  <img alt="Release exam: budget extraction 2 of 8 to 6 of 8, golden cases 1 of 5 to 4 of 5, documents read 12 of 41 to 48 of 48, logged as still not passed. 300M+ accounts on the sign-in path. $10M COGS saved on an $80M spend. 25 PRs merged in five months. 356K lines in Vhyral." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/proof-light.svg" width="100%">
 </picture>
 
 ---
 
-## How I actually work
+## How I Think
+
+**A gamer just wants to play FIFA with his friend.**
+One support agent shared a video of a user hitting seven consent and upsell screens back to back
+trying to reach Outlook. They never made it to the inbox. That video became the anchor. Make the
+security layer invisible when things are fine, and precise when they are not.
+
+**The $80M cost breakdown didn't exist. I built it.**
+Nobody asked. I pulled session data across billions of auth events and found half of SMS OTP
+spend came from forgotten passwords, and that splitting consumed from unconsumed codes showed
+exactly where the fraud was. Prioritization fights end when someone brings the spreadsheet
+everyone references.
+
+**Technically the modal opened. The user never saw it.**
+The z-index sat below another component. You only catch that watching session replays: someone
+tries, fails, and moves on. It is why requirements written at a distance from the system almost
+always miss something, and it is in every acceptance criterion I write now.
 
 ```mermaid
 flowchart LR
@@ -39,130 +106,61 @@ flowchart LR
     F -->|"variance, not a gain"| D
     F -->|"holds on both runs"| G["Ship"]
 
-    classDef field fill:#0081f2,stroke:#0081f2,color:#ffffff
-    classDef build fill:#10233f,stroke:#0081f2,color:#ffffff
-    classDef gate  fill:#fbbf24,stroke:#b45309,color:#071a33
-    classDef done  fill:#047857,stroke:#047857,color:#ffffff
-    class A,B,C field
-    class D,E build
+    classDef step fill:#18181b,stroke:#52525b,color:#fafafa
+    classDef gate fill:#fafafa,stroke:#18181b,color:#18181b
+    classDef done fill:#52525b,stroke:#52525b,color:#ffffff
+    class A,B,C,D,E step
     class F gate
     class G done
 ```
 
-**The loop is the point.** One pass cannot separate a real improvement from model variance, so
-every code version runs twice on an identical prompt. That rule is why the numbers below are
-numbers and not vibes.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Forward-deployed
-
-I sat with customer engineers and control owners, not on quarterly check-ins. I confirmed a
-24-control register against a live tenant line by line and found where it had silently
-diverged. One spec went from that conversation to production in six days.
-
-</td>
-<td width="33%" valign="top">
-
-### Evals over vibes
-
-8 graded cases across two lanes, against hand-built answer keys. Budget extraction went
-2/8 to 6/8, documents read 12/41 to 48/48. I logged in the same tracker that the release
-exam still had not passed.
-
-</td>
-<td width="33%" valign="top">
-
-### PM who ships code
-
-25 pull requests merged into a production monorepo in five months, built as reference
-implementations in Claude Code and reviewed by engineers. It became standing team practice.
-
-</td>
-</tr>
-</table>
-
-Two more worth naming. At Microsoft I owned API contracts consumed by 7+ product surfaces and
-built the sign-in and sign-up migration engine across Outlook, Teams, Xbox, Windows and M365,
-sequencing rollout by risk tier across 300M+ accounts. And an unassigned Kusto query against an
-$80M annual SMS authentication spend surfaced International Revenue Share Fraud taking roughly
-10% of it. I built the mitigation workstream out of that audit.
-
 ---
 
-## Building
+## Behind the Lens
 
-<table>
-<tr><td valign="top" width="50%">
+I also pick up a camera.
 
-### [Vhyral](https://vhyral.com) &nbsp;<img src="https://img.shields.io/badge/current_focus-0081f2?style=flat-square" alt="current focus">
+<a href="https://www.vhyral.com/elijah">
+  <img alt="Four frames from drone footage: the Chicago River dyed green on St. Patrick's Day, the West Loop at night, the Chicago River at night, and Wrigleyville by day." src="https://raw.githubusercontent.com/elijahola/elijahola/master/assets/lens.jpg" width="100%">
+</a>
 
-Solo-built: web, iOS and Android. AI onboarding that builds a small business a working site,
-bookings with Stripe deposits, lead alerts.
-
-`~356,000` lines of TypeScript and Python · `1,410` commits on main · NestJS on Postgres,
-Playwright and Puppeteer workers, Stripe, and OpenAI's SDK running the production AI features.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-e0234e?style=flat-square&logo=nestjs&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white)
-
-</td><td valign="top" width="50%">
-
-### [OraVew / VenueBox](https://github.com/OraVew) &nbsp;<img src="https://img.shields.io/badge/where_the_thesis_came_from-1b3f6e?style=flat-square" alt="where the thesis came from">
-
-The company I co-founded before Vhyral. We ran a 1,900 sq ft Chicago event venue and production
-studio: 400+ guests a month, and 5 stars across 100+ reviews for the venue on Google, Peerspace,
-TagVenue, Storefront and Zola.
-
-I sold through those marketplaces and paid their commissions, so I built the direct-booking
-alternative. First a channel manager for our own venue, then productized as VenueBox:
-`51` venues onboarded across Chicago, Houston, Dallas and Philadelphia. I ran the paid
-acquisition too: 38 Meta campaigns, 800+ qualified leads, one funnel at 404 leads for $9.06 each.
-
-</td></tr>
-</table>
-
-> [!NOTE]
-> **Most of my code is not on this profile.** [`github.com/OraVew`](https://github.com/OraVew)
-> holds 13 repositories built between 2023 and 2026, and roughly 2,400 of its ~3,000 commits are
-> mine, written while running the venue. The big ones are `cmbeta` (the channel manager and
-> matchmaking platform, 2,213 commits), `channelmanager`, `veyraOS`, `honeybooker` and `venuebox`.
-
-**[therapyequipped](https://github.com/elijahola/therapyequipped)** is public and the recent
-commits are agent co-authored, so it is a fair example of how I work with coding agents.
-
----
-
-## Stack and tools
-
-![TypeScript](https://img.shields.io/badge/TypeScript-071a33?style=flat-square&logo=typescript&logoColor=3178c6)
-![Python](https://img.shields.io/badge/Python-071a33?style=flat-square&logo=python&logoColor=ffd43b)
-![NestJS](https://img.shields.io/badge/NestJS-071a33?style=flat-square&logo=nestjs&logoColor=e0234e)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-071a33?style=flat-square&logo=postgresql&logoColor=4169e1)
-![Stripe](https://img.shields.io/badge/Stripe-071a33?style=flat-square&logo=stripe&logoColor=635bff)
-![OpenAI](https://img.shields.io/badge/OpenAI_SDK-071a33?style=flat-square&logo=openai&logoColor=ffffff)
-![Claude](https://img.shields.io/badge/Claude_Code-071a33?style=flat-square&logo=anthropic&logoColor=d97757)
-![Playwright](https://img.shields.io/badge/Playwright-071a33?style=flat-square&logo=playwright&logoColor=2ead33)
-![Puppeteer](https://img.shields.io/badge/Puppeteer-071a33?style=flat-square&logo=puppeteer&logoColor=40b5a4)
-![Azure](https://img.shields.io/badge/Kusto-071a33?style=flat-square&logo=microsoftazure&logoColor=0078d4)
-
-`LLM evals` · `agentic workflows` · `API contract design` · `forward-deployed delivery` · `0 to 1`
+<sub>St. Patrick on the Chicago River · West Loop · Chicago River at night · Wrigleyville.
+Listing and home tour films at <a href="https://www.vhyral.com/elijah">vhyral.com/elijah</a>.</sub>
 
 ---
 
 ## Background
 
-**BS Computer Science**, secondary major in Entrepreneurship, Washington University in St. Louis.
-Completed while working full-time at Microsoft.
+| | |
+|---|---|
+| **Microsoft** · May 2020 to May 2025 | PM Intern, SWE Intern, PM I, PM II. Consumer and Enterprise Identity. |
+| **OraVew** · Jun 2023 to Jun 2025 | Chicago community venue and production space. 400+ guests a month, 5 stars across 100+ reviews for the venue. |
+| **VenueBox → Vhyral** · Jan 2024 to present | Co-Founder and Product Lead. TypeScript SaaS built out of operator pain. |
+| **Pulse Security AI** · 2026 | AI product, forward-deployed on the flagship enterprise design partner. |
+| **OraHacks** · 2023 to present | Co-founded a volunteer-run nonprofit hackathon for Chicago builders. 70+ participants, $5K+ in prizes. |
+| **Washington University in St. Louis** | BS Computer Science and Entrepreneurship, August 2023. Completed while working full-time at Microsoft. |
 
-<p align="center">
-  <br>
-  <a href="https://vhyral.com"><img alt="vhyral.com" src="https://img.shields.io/badge/vhyral.com-0081f2?style=for-the-badge&logoColor=white&labelColor=071a33"></a>
-  <a href="https://www.linkedin.com/in/elijaholasunkanmi/"><img alt="LinkedIn" src="https://img.shields.io/badge/in/elijaholasunkanmi-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=071a33"></a>
-  <img alt="Chicago, IL" src="https://img.shields.io/badge/Chicago,_IL-1b3f6e?style=for-the-badge&labelColor=071a33">
+**Stack**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3f3f46?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3f3f46?style=flat-square&logo=python&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-3f3f46?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3f3f46?style=flat-square&logo=postgresql&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-3f3f46?style=flat-square&logo=stripe&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude_API-3f3f46?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-3f3f46?style=flat-square&logo=openai&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-3f3f46?style=flat-square&logo=playwright&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-3f3f46?style=flat-square&logo=ffmpeg&logoColor=white)
+![Azure](https://img.shields.io/badge/Kusto-3f3f46?style=flat-square&logo=microsoftazure&logoColor=white)
+
+---
+
+## Let's Talk
+
+Interested in fintech, AI, identity, security and hospitality.
+
+<p>
+  <a href="https://www.vhyral.com/elijah"><img alt="vhyral.com/elijah" src="https://img.shields.io/badge/vhyral.com/elijah-3f3f46?style=for-the-badge&labelColor=18181b"></a>
+  <a href="https://www.linkedin.com/in/elijaholasunkanmi/"><img alt="LinkedIn" src="https://img.shields.io/badge/in/elijaholasunkanmi-3f3f46?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=18181b"></a>
+  <img alt="Chicago, IL" src="https://img.shields.io/badge/Chicago,_IL-18181b?style=for-the-badge&labelColor=18181b">
 </p>

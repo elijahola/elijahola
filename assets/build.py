@@ -1,182 +1,168 @@
 #!/usr/bin/env python3
-"""Profile art for github.com/elijahola, light and dark from one palette.
-
-Brand is taken from the Vhyral logo mark: a white chevron on #0081f2.
-Amber is reserved for the honest-status line, green for a passing lane.
-Regenerate:  python3 assets/build.py
-"""
+# Profile art for github.com/elijahola.
+#
+# Follows vhyral.com/elijah: a dark photographic hero using his own night drone
+# footage, editorial serif display type, monochrome content cards, hairline
+# rules, small pill tags. Colour comes from the photograph, not from a brand hue.
+# Regenerate:  python3 assets/build.py
+import base64
 import os
 
 OUT = os.path.dirname(os.path.abspath(__file__))
-FONT = "ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif"
+HERO_BG = os.path.join(OUT, "hero-bg.jpg")  # frame from NiteOra.m4v, his own footage
+
+SERIF = "ui-serif,Georgia,'Iowan Old Style','Times New Roman',Times,serif"
+SANS = "ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
 THEMES = {
-    "dark": dict(
-        bg="#071a33", bg2="#0b2546", panel="#0d2a4f", line="#1b3f6e",
-        fg="#f2f7ff", mut="#8aa6c8", dim="#5b799b",
-        brand="#3da5ff", brand2="#0081f2", glow="#0081f2",
-        amber="#fbbf24", green="#34d399", track="#17365f", chip="#0f2f58",
-        grid_op="0.5", mark_op="0.10", glow_op="0.34",
-    ),
-    "light": dict(
-        bg="#ffffff", bg2="#f2f7fd", panel="#f6fafe", line="#d8e6f5",
-        fg="#071a33", mut="#4a6882", dim="#7f98b5",
-        brand="#0070d6", brand2="#0081f2", glow="#8ec8ff",
-        amber="#b45309", green="#047857", track="#dfeaf7", chip="#eaf3fd",
-        grid_op="0.7", mark_op="0.07", glow_op="0.50",
-    ),
+    "dark": dict(bg="#0a0a0a", fg="#ffffff", mut="#a3a3a3", dim="#6b6b6b",
+                 line="#2a2a2a", pill="#171717", track="#242424", bar="#fafafa"),
+    "light": dict(bg="#ffffff", fg="#0a0a0a", mut="#525252", dim="#8a8a8a",
+                  line="#e5e5e5", pill="#f5f5f5", track="#ebebeb", bar="#0a0a0a"),
 }
 
-# The two lanes of the eval harness, before and after the run-twice rule.
-EXAM = [
-    ("budget extraction", 2, 8, 6, 8),
-    ("golden cases", 1, 5, 4, 5),
-    ("documents read", 12, 41, 48, 48),
-]
+HEADLINE = ["I've shipped to 300M users", "and I still answer the door."]
+CHIPS = ["Ex-Microsoft PM II", "AI product", "forward-deployed", "LLM evals"]
 
-TILES = [
-    ("300M+", "accounts in the sign-in migration", "Microsoft"),
-    ("7+", "surfaces on API contracts I owned", "Microsoft"),
-    ("$8M", "of fraud found in an $80M spend", "Microsoft"),
-    ("25", "PRs merged in five months", "Pulse Security AI"),
-    ("356K", "lines of TypeScript and Python", "Vhyral"),
-    ("51", "venues onboarded in four cities", "VenueBox"),
-]
+EXAM = [("budget extraction", 2, 8, 6, 8),
+        ("golden cases", 1, 5, 4, 5),
+        ("documents read", 12, 41, 48, 48)]
 
-CHEVRON = '<path d="M12 14L24 34L36 14" fill="none" stroke="{stroke}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+NUMBERS = [("300M+", "accounts on the sign-in path"),
+           ("$10M", "COGS saved on an $80M spend"),
+           ("25", "PRs merged in five months"),
+           ("356K", "lines in Vhyral")]
 
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def banner(t):
-    c = THEMES[t]
-    W, H = 1200, 320
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"'
-         f' role="img" aria-label="Elijah Olasunkanmi, AI Product Manager in Chicago. I ship specs'
-         f' and I ship code. Beside it, a release exam readout: budget extraction 2 of 8 to 6 of 8,'
-         f' golden cases 1 of 5 to 4 of 5, documents read 12 of 41 to 48 of 48, with a logged note'
-         f' that the release exam still had not passed.">']
-    s.append(f'''<defs>
- <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="{c['bg']}"/><stop offset="1" stop-color="{c['bg2']}"/>
- </linearGradient>
- <radialGradient id="glow" cx="0.78" cy="0.12" r="0.75">
-  <stop offset="0" stop-color="{c['glow']}" stop-opacity="{c['glow_op']}"/>
-  <stop offset="1" stop-color="{c['glow']}" stop-opacity="0"/>
- </radialGradient>
- <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="{c['brand2']}"/><stop offset="1" stop-color="{c['brand2']}" stop-opacity="0"/>
- </linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-  <path d="M32 0H0V32" fill="none" stroke="{c['line']}" stroke-width="1" stroke-opacity="{c['grid_op']}"/>
- </pattern>
- <clipPath id="card"><rect width="{W}" height="{H}" rx="18"/></clipPath>
-</defs>''')
-    s.append('<g clip-path="url(#card)">')
-    s.append(f'<rect width="{W}" height="{H}" fill="url(#bgg)"/>')
-    s.append(f'<rect width="{W}" height="{H}" fill="url(#grid)"/>')
-    s.append(f'<rect width="{W}" height="{H}" fill="url(#glow)"/>')
+def hero():
+    W, H = 1200, 340
+    b64 = base64.b64encode(open(HERO_BG, "rb").read()).decode()
+    s = []
+    s.append('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"'
+             ' width="%d" height="%d" viewBox="0 0 %d %d" role="img"'
+             ' aria-label="Elijah Olasunkanmi, Greater Chicago Area. %s'
+             ' Ex-Microsoft PM II, AI product, forward-deployed, LLM evals.'
+             ' Background is his own night drone footage of the Chicago River.">'
+             % (W, H, W, H, esc(" ".join(HEADLINE))))
+    s.append('<defs>')
+    s.append('<linearGradient id="scrim" x1="0" y1="0" x2="1" y2="0">'
+             '<stop offset="0" stop-color="#000000" stop-opacity="0.80"/>'
+             '<stop offset="0.55" stop-color="#000000" stop-opacity="0.56"/>'
+             '<stop offset="1" stop-color="#000000" stop-opacity="0.26"/></linearGradient>')
+    s.append('<linearGradient id="vign" x1="0" y1="0" x2="0" y2="1">'
+             '<stop offset="0" stop-color="#000000" stop-opacity="0.42"/>'
+             '<stop offset="0.5" stop-color="#000000" stop-opacity="0.08"/>'
+             '<stop offset="1" stop-color="#000000" stop-opacity="0.48"/></linearGradient>')
+    s.append('<clipPath id="hc"><rect width="%d" height="%d" rx="18"/></clipPath>' % (W, H))
+    s.append('</defs>')
+    s.append('<g clip-path="url(#hc)">')
+    s.append('<image x="0" y="0" width="%d" height="%d" preserveAspectRatio="xMidYMid slice"'
+             ' xlink:href="data:image/jpeg;base64,%s"/>' % (W, H, b64))
+    s.append('<rect width="%d" height="%d" fill="url(#scrim)"/>' % (W, H))
+    s.append('<rect width="%d" height="%d" fill="url(#vign)"/>' % (W, H))
 
-    # Oversized chevron bled off the left edge as a watermark.
-    s.append(f'<g opacity="{c["mark_op"]}" transform="translate(-60,20) scale(6.2)">'
-             + CHEVRON.format(stroke=c["brand2"], w=4) + '</g>')
+    x = 64
+    label = "Greater Chicago Area"
+    tw = round(28 + len(label) * 12 * 0.56)
+    s.append('<rect x="%d" y="48" width="%d" height="27" rx="13.5" fill="#000000"'
+             ' fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.28"/>' % (x, tw))
+    s.append('<text x="%d" y="66" font-family="%s" font-size="12" text-anchor="middle"'
+             ' fill="#e8e8e8">%s</text>' % (x + tw / 2, SANS, label))
 
-    x = 60
-    s.append(f'<g font-family="{FONT}">')
-    # Logo chip: the 48-unit mark scaled to fill a 34px rounded square.
-    s.append(f'<rect x="{x}" y="52" width="34" height="34" rx="9" fill="{c["brand2"]}"/>')
-    s.append(f'<g transform="translate({x},52) scale(0.7083)">'
-             + CHEVRON.format(stroke="#ffffff", w=5) + '</g>')
-    s.append(f'<text x="{x + 48}" y="75" font-size="13" font-weight="700" letter-spacing="2.6"'
-             f' fill="{c["brand"]}">AI PRODUCT MANAGER &#183; CHICAGO</text>')
-    s.append(f'<text x="{x}" y="150" font-size="52" font-weight="800" letter-spacing="-1.2"'
-             f' fill="{c["fg"]}">Elijah Olasunkanmi</text>')
-    s.append(f'<rect x="{x}" y="170" width="300" height="3" rx="1.5" fill="url(#rule)"/>')
-    s.append(f'<text x="{x}" y="208" font-size="21" fill="{c["mut"]}">I ship specs and I ship code.</text>')
+    y = 158
+    for line in HEADLINE:
+        s.append('<text x="%d" y="%d" font-family="%s" font-size="48" font-weight="700"'
+                 ' letter-spacing="-0.6" fill="#ffffff">%s</text>' % (x, y, SERIF, esc(line)))
+        y += 56
+
     cx = x
-    for ch in ("forward-deployed", "LLM evals", "0 to 1"):
-        w = round(13 + len(ch) * 7.6)
-        s.append(f'<rect x="{cx}" y="230" width="{w}" height="30" rx="15" fill="{c["chip"]}" stroke="{c["line"]}"/>')
-        s.append(f'<text x="{cx + w // 2}" y="250" font-size="13" font-weight="600" text-anchor="middle"'
-                 f' fill="{c["brand"]}">{esc(ch)}</text>')
-        cx += w + 10
-    s.append('</g>')
+    for ch in CHIPS:
+        w = round(28 + len(ch) * 12.5 * 0.56)
+        s.append('<rect x="%d" y="236" width="%d" height="28" rx="14" fill="#000000"'
+                 ' fill-opacity="0.5" stroke="#ffffff" stroke-opacity="0.22"/>' % (cx, w))
+        s.append('<text x="%d" y="254.5" font-family="%s" font-size="12.5" text-anchor="middle"'
+                 ' fill="#dddddd">%s</text>' % (cx + w / 2, SANS, esc(ch)))
+        cx += w + 9
 
-    px, py, pw, ph = 714, 46, 440, 228
-    s.append(f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="14" fill="{c["panel"]}" stroke="{c["line"]}"/>')
-    s.append(f'<g font-family="{MONO}">')
-    s.append(f'<circle cx="{px + 22}" cy="{py + 26}" r="4.5" fill="{c["green"]}"/>')
-    s.append(f'<text x="{px + 38}" y="{py + 31}" font-size="12" font-weight="700" letter-spacing="1.8"'
-             f' fill="{c["mut"]}">RELEASE EXAM</text>')
-    s.append(f'<text x="{px + pw - 22}" y="{py + 31}" font-size="11" text-anchor="end"'
-             f' fill="{c["dim"]}">run twice, same prompt</text>')
-    ry = py + 62
-    bw = pw - 44
-    for name, b, bd, a, ad in EXAM:
-        s.append(f'<text x="{px + 22}" y="{ry}" font-size="12.5" fill="{c["fg"]}">{esc(name)}</text>')
-        s.append(f'<text x="{px + pw - 22}" y="{ry}" font-size="12.5" text-anchor="end" fill="{c["dim"]}">'
-                 f'{b}/{bd} <tspan fill="{c["mut"]}">&#8594;</tspan> '
-                 f'<tspan fill="{c["green"]}" font-weight="700">{a}/{ad}</tspan></text>')
-        # Base is where the lane started; the bright segment is the gain, so the
-        # jump is legible from the bar alone and not only from the numbers.
-        w_before, w_after = bw * b / bd, bw * a / ad
-        s.append(f'<rect x="{px + 22}" y="{ry + 9}" width="{bw}" height="7" rx="3.5" fill="{c["track"]}"/>')
-        s.append(f'<rect x="{px + 22}" y="{ry + 9}" width="{w_before:.1f}" height="7" rx="3.5"'
-                 f' fill="{c["brand2"]}" opacity="0.34"/>')
-        s.append(f'<rect x="{px + 22 + w_before:.1f}" y="{ry + 9}" width="{w_after - w_before:.1f}"'
-                 f' height="7" rx="3.5" fill="{c["brand2"]}"/>')
-        s.append(f'<rect x="{px + 21 + w_before:.1f}" y="{ry + 5}" width="2" height="15" rx="1"'
-                 f' fill="{c["panel"]}"/>')
-        ry += 50
-    s.append(f'<text x="{px + 22}" y="{py + ph - 16}" font-size="11.5" fill="{c["amber"]}">'
-             f'&#9679; logged: release exam still not passed</text>')
-    s.append('</g></g>')
-    s.append(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="{c["line"]}"/>')
+    s.append('</g>')
+    s.append('<rect x="0.5" y="0.5" width="%d" height="%d" rx="18" fill="none" stroke="#ffffff"'
+             ' stroke-opacity="0.12"/>' % (W - 1, H - 1))
     s.append('</svg>')
     return "\n".join(s)
 
 
-def receipts(t):
+def proof(t):
     c = THEMES[t]
     W, H = 1200, 300
-    cols, nrows, pad = 3, 2, 26
-    cw = (W - pad * 2) / cols
-    chh = (H - pad * 2) / nrows
-    alt = "; ".join(f"{n} {l} at {w}" for n, l, w in TILES)
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"'
-         f' role="img" aria-label="Six numbers from shipped work: {esc(alt)}.">']
-    s.append(f'''<defs>
- <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="{c['bg']}"/><stop offset="1" stop-color="{c['bg2']}"/>
- </linearGradient>
- <clipPath id="rcard"><rect width="{W}" height="{H}" rx="18"/></clipPath>
-</defs>''')
-    s.append('<g clip-path="url(#rcard)">')
-    s.append(f'<rect width="{W}" height="{H}" fill="url(#rbg)"/>')
-    s.append(f'<g font-family="{FONT}">')
-    for i, (num, label, where) in enumerate(TILES):
-        col, row = i % cols, i // cols
-        tx, ty = pad + col * cw, pad + row * chh
-        if col:
-            s.append(f'<rect x="{tx - 1:.0f}" y="{ty + 10:.0f}" width="1" height="{chh - 26:.0f}" fill="{c["line"]}"/>')
-        if row:
-            s.append(f'<rect x="{pad}" y="{ty - 1:.0f}" width="{W - pad * 2}" height="1" fill="{c["line"]}"/>')
-        s.append(f'<text x="{tx + 24:.0f}" y="{ty + 56:.0f}" font-size="44" font-weight="800"'
-                 f' letter-spacing="-1.5" fill="{c["brand"]}">{esc(num)}</text>')
-        s.append(f'<text x="{tx + 24:.0f}" y="{ty + 82:.0f}" font-size="13.5" fill="{c["fg"]}">{esc(label)}</text>')
-        s.append(f'<text x="{tx + 24:.0f}" y="{ty + 103:.0f}" font-size="11" font-weight="700"'
-                 f' letter-spacing="1.3" fill="{c["dim"]}">{esc(where.upper())}</text>')
-    s.append('</g></g>')
-    s.append(f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="{c["line"]}"/>')
+    split = 660
+    alt = ("Release exam: budget extraction 2 of 8 to 6 of 8, golden cases 1 of 5 to 4 of 5,"
+           " documents read 12 of 41 to 48 of 48, logged as still not passed. "
+           + "; ".join("%s %s" % (n, l) for n, l in NUMBERS))
+    s = []
+    s.append('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d"'
+             ' role="img" aria-label="%s.">' % (W, H, W, H, esc(alt)))
+    s.append('<clipPath id="pc"><rect width="%d" height="%d" rx="18"/></clipPath>' % (W, H))
+    s.append('<g clip-path="url(#pc)">')
+    s.append('<rect width="%d" height="%d" fill="%s"/>' % (W, H, c["bg"]))
+    s.append('<rect x="%d" y="40" width="1" height="%d" fill="%s"/>' % (split, H - 80, c["line"]))
+
+    x = 56
+    s.append('<text x="%d" y="62" font-family="%s" font-size="11.5" font-weight="700"'
+             ' letter-spacing="2" fill="%s">RELEASE EXAM</text>' % (x, MONO, c["dim"]))
+    s.append('<text x="%d" y="62" font-family="%s" font-size="11" text-anchor="end"'
+             ' fill="%s">run twice, same prompt</text>' % (split - 40, MONO, c["dim"]))
+
+    ry = 106
+    bw = split - 40 - x
+    for name, b, bd, a, ad in EXAM:
+        wb, wa = bw * b / bd, bw * a / ad
+        s.append('<text x="%d" y="%d" font-family="%s" font-size="13.5" fill="%s">%s</text>'
+                 % (x, ry, SANS, c["fg"], esc(name)))
+        s.append('<text x="%d" y="%d" font-family="%s" font-size="12.5" text-anchor="end"'
+                 ' fill="%s">%d/%d &#8594; <tspan fill="%s" font-weight="700">%d/%d</tspan></text>'
+                 % (x + bw, ry, MONO, c["dim"], b, bd, c["fg"], a, ad))
+        s.append('<rect x="%d" y="%d" width="%d" height="6" rx="3" fill="%s"/>'
+                 % (x, ry + 10, bw, c["track"]))
+        # Where the lane started, then the gain, so the jump reads from the bar alone.
+        s.append('<rect x="%d" y="%d" width="%.1f" height="6" rx="3" fill="%s" opacity="0.32"/>'
+                 % (x, ry + 10, wb, c["bar"]))
+        s.append('<rect x="%.1f" y="%d" width="%.1f" height="6" rx="3" fill="%s"/>'
+                 % (x + wb, ry + 10, wa - wb, c["bar"]))
+        s.append('<rect x="%.1f" y="%d" width="2" height="14" fill="%s"/>'
+                 % (x + wb - 1, ry + 6, c["bg"]))
+        ry += 52
+
+    s.append('<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s">'
+             'logged: release exam still not passed</text>' % (x, H - 42, MONO, c["mut"]))
+
+    nx = split + 56
+    for i, (num, lab) in enumerate(NUMBERS):
+        col, row = i % 2, i // 2
+        tx, ty = nx + col * 232, 104 + row * 100
+        s.append('<text x="%d" y="%d" font-family="%s" font-size="40" font-weight="700"'
+                 ' letter-spacing="-1" fill="%s">%s</text>' % (tx, ty, SERIF, c["fg"], esc(num)))
+        s.append('<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>'
+                 % (tx, ty + 24, SANS, c["mut"], esc(lab)))
+
+    s.append('</g>')
+    s.append('<rect x="0.5" y="0.5" width="%d" height="%d" rx="18" fill="none" stroke="%s"/>'
+             % (W - 1, H - 1, c["line"]))
     s.append('</svg>')
     return "\n".join(s)
 
 
 if __name__ == "__main__":
+    open(os.path.join(OUT, "hero.svg"), "w").write(hero())
     for theme in THEMES:
-        open(os.path.join(OUT, f"banner-{theme}.svg"), "w").write(banner(theme))
-        open(os.path.join(OUT, f"receipts-{theme}.svg"), "w").write(receipts(theme))
+        open(os.path.join(OUT, "proof-%s.svg" % theme), "w").write(proof(theme))
+    for old in ("banner-dark.svg", "banner-light.svg", "receipts-dark.svg",
+                "receipts-light.svg", "hero-dark.svg", "hero-light.svg"):
+        p = os.path.join(OUT, old)
+        if os.path.exists(p):
+            os.remove(p)
     print("wrote:", ", ".join(sorted(f for f in os.listdir(OUT) if f.endswith(".svg"))))

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Release exam: budget extraction 2 of 8 to 6 of 8, golden cases 1 of 5 to 4 of 5, documents read 12 of 41 to 48 of 48, logged as still not passed. 300M+ accounts on the sign-in path; $10M COGS saved on an $80M spend; 25 PRs merged in five months; 356K lines in Vhyral.">
+<clipPath id="pc"><rect width="1200" height="300" rx="18"/></clipPath>
+<g clip-path="url(#pc)">
+<rect width="1200" height="300" fill="#0a0a0a"/>
+<rect x="660" y="40" width="1" height="220" fill="#2a2a2a"/>
+<text x="56" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#6b6b6b">RELEASE EXAM</text>
+<text x="620" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" text-anchor="end" fill="#6b6b6b">run twice, same prompt</text>
+<text x="56" y="106" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13.5" fill="#ffffff">budget extraction</text>
+<text x="620" y="106" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" text-anchor="end" fill="#6b6b6b">2/8 &#8594; <tspan fill="#ffffff" font-weight="700">6/8</tspan></text>
+<rect x="56" y="116" width="564" height="6" rx="3" fill="#242424"/>
+<rect x="56" y="116" width="141.0" height="6" rx="3" fill="#fafafa" opacity="0.32"/>
+<rect x="197.0" y="116" width="282.0" height="6" rx="3" fill="#fafafa"/>
+<rect x="196.0" y="112" width="2" height="14" fill="#0a0a0a"/>
+<text x="56" y="158" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13.5" fill="#ffffff">golden cases</text>
+<text x="620" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" text-anchor="end" fill="#6b6b6b">1/5 &#8594; <tspan fill="#ffffff" font-weight="700">4/5</tspan></text>
+<rect x="56" y="168" width="564" height="6" rx="3" fill="#242424"/>
+<rect x="56" y="168" width="112.8" height="6" rx="3" fill="#fafafa" opacity="0.32"/>
+<rect x="168.8" y="168" width="338.4" height="6" rx="3" fill="#fafafa"/>
+<rect x="167.8" y="164" width="2" height="14" fill="#0a0a0a"/>
+<text x="56" y="210" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13.5" fill="#ffffff">documents read</text>
+<text x="620" y="210" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" text-anchor="end" fill="#6b6b6b">12/41 &#8594; <tspan fill="#ffffff" font-weight="700">48/48</tspan></text>
+<rect x="56" y="220" width="564" height="6" rx="3" fill="#242424"/>
+<rect x="56" y="220" width="165.1" height="6" rx="3" fill="#fafafa" opacity="0.32"/>
+<rect x="221.1" y="220" width="398.9" height="6" rx="3" fill="#fafafa"/>
+<rect x="220.1" y="216" width="2" height="14" fill="#0a0a0a"/>
+<text x="56" y="258" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#a3a3a3">logged: release exam still not passed</text>
+<text x="716" y="104" font-family="ui-serif,Georgia,'Iowan Old Style','Times New Roman',Times,serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#ffffff">300M+</text>
+<text x="716" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#a3a3a3">accounts on the sign-in path</text>
+<text x="948" y="104" font-family="ui-serif,Georgia,'Iowan Old Style','Times New Roman',Times,serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#ffffff">$10M</text>
+<text x="948" y="128" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#a3a3a3">COGS saved on an $80M spend</text>
+<text x="716" y="204" font-family="ui-serif,Georgia,'Iowan Old Style','Times New Roman',Times,serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#ffffff">25</text>
+<text x="716" y="228" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#a3a3a3">PRs merged in five months</text>
+<text x="948" y="204" font-family="ui-serif,Georgia,'Iowan Old Style','Times New Roman',Times,serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#ffffff">356K</text>
+<text x="948" y="228" font-family="ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="12" fill="#a3a3a3">lines in Vhyral</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="none" stroke="#2a2a2a"/>
+</svg>
